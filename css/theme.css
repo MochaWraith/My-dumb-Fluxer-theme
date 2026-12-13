@@ -90,7 +90,7 @@ body {
 	/* ----------------------------------------------------------------------- */
 	
 	/* Background Image */
-	--ThemeBackgroundImage: url("https://raw.githubusercontent.com/MochaWraith/My-dumb-Fluxer-theme/refs/heads/main/Image/rosaria.png?token=GHSAT0AAAAAAET4KWGFS7F5V7VEHEQLNFNK2Y3XX2A");
+	--ThemeBackgroundImage: url("https://raw.githubusercontent.com/MochaWraith/My-dumb-Fluxer-theme/refs/heads/main/Image/rosaria.png");
 	/* fallback color behind the background image. can be used to give your bg image a tint */
 	--ThemeBackgroundColor: #222;
 	/* Image position | center, left, right, bottom, top */
@@ -109,7 +109,7 @@ body {
 	/* ----------------------------------------------------------------------- */
 	
 	--ThemeOverlayOpacity: 0.12;
-	--ThemeScreenOverlay: url('https://raw.githubusercontent.com/MochaWraith/My-dumb-Fluxer-theme/refs/heads/main/Image/NoiseTexture.png?token=GHSAT0AAAAAAET4KWGEFS7PMOLR3RCN2OA62Y3X2HQ');
+	--ThemeScreenOverlay: url('https://raw.githubusercontent.com/MochaWraith/My-dumb-Fluxer-theme/refs/heads/main/Image/NoiseTexture.png');
 
 	/* ----------------------------------------------------------------------- */
 	/* PANELS
