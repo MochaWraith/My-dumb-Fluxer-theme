@@ -51,8 +51,8 @@ body {
 	/* Colors & default theme overrides
 	/* ----------------------------------------------------------------------- */
 	
-	--brand-primary: rgb(96, 174, 229);
-	--brand-secondary: rgb(78, 121, 167);
+	--brand-primary: #9CBBAA;
+	--brand-secondary: #9CBBAA;
 	
 	--ThemeMessageBubbleColor: rgba(255, 255, 255, .06);
 	--ThemeFlatPrimary: #16161c;
