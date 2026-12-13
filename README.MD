@@ -9,10 +9,10 @@ They will i had to set it to public for the image to work, since im pretty much 
 
 
 
-Rosaria:
+(Wife's wife) Rosaria:
 
 https://fluxer.com/theme/3bdfa399cbabb744
 
-My theme for meeeeee:
+(Stars) My theme for meeeeee:
 
-https://fluxer.com/theme/a183cc00c2249cb7
+https://fluxer.com/theme/6b721a2eae1ec0ca
