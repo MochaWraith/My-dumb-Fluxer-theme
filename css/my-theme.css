@@ -94,11 +94,11 @@ body {
 	/* fallback color behind the background image. can be used to give your bg image a tint */
 	--ThemeBackgroundColor: #222;
 	/* Image position | center, left, right, bottom, top */
-	--ThemeBackgroundPosition: top;
+	--ThemeBackgroundPosition: center;
 	/* To cover the entire app, set to "cover". You can also set it to "100% 100%" but the image will be stretched. Set to "contain" to see the entire image */
 	--ThemeBackgroundSize: cover;
 	/* if you want the image to repeat */
-	--ThemeBackgroundRepeat: no-repeat;
+	--ThemeBackgroundRepeat: repeat;
 	/* Set to 0 to remove blur. alternatively you can use --ThemePanelBlur to add blur */
 	--ThemeBackgroundBlur: 10px;
 	/* 0 is fully transparent, 1 is fully visible */
