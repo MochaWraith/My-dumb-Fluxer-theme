@@ -90,7 +90,7 @@ body {
 	/* ----------------------------------------------------------------------- */
 	
 	/* Background Image */
-	--ThemeBackgroundImage: url("https://raw.githubusercontent.com/MochaWraith/My-dumb-Fluxer-theme/refs/heads/main/Image/rosaria.png");
+	--ThemeBackgroundImage: url("https://raw.githubusercontent.com/MochaWraith/My-dumb-Fluxer-theme/refs/heads/main/Image/stars.gif");
 	/* fallback color behind the background image. can be used to give your bg image a tint */
 	--ThemeBackgroundColor: #222;
 	/* Image position | center, left, right, bottom, top */
