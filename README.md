@@ -10,7 +10,7 @@ They will i had to set it to public for the image to work, since im pretty much 
 
 
 Rosaria:
-https://fluxer.com/theme/de988f1d879ae8c5
+https://fluxer.com/theme/a8884a473fc38545
 
 My theme for meeeeee:
 link here
