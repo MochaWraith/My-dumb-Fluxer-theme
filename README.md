@@ -7,4 +7,4 @@ Hopefully no one will see this since I did set it to private.
 
 They will i had to set it to public for the image to work, since im pretty much using github as a CDN lmao.
 
-https://fluxer.com/theme/3c17279d7ce0af3c
+https://fluxer.com/theme/de988f1d879ae8c5
