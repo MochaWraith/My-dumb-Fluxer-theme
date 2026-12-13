@@ -23,7 +23,7 @@ body {
 	/* see also: --ThemeRoundingMultiplier */
 	--UseDefaultRounding: off; 
 	/* decide if you want to disable some additional animations added by the theme | Options: off, on */
-	--ExtraAnimations: on;
+	--ExtraAnimations: off;
 	/* Controls the server list position. Options: off | on */
 	--Horizontal-Serverlist: off;
 	/* Controls the server list alignment. center only works with the horizontal serverlist. 
