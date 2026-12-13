@@ -96,7 +96,7 @@ body {
 	/* Image position | center, left, right, bottom, top */
 	--ThemeBackgroundPosition: center;
 	/* To cover the entire app, set to "cover". You can also set it to "100% 100%" but the image will be stretched. Set to "contain" to see the entire image */
-	--ThemeBackgroundSize: cover;
+	--ThemeBackgroundSize: 100%;
 	/* if you want the image to repeat */
 	--ThemeBackgroundRepeat: repeat;
 	/* Set to 0 to remove blur. alternatively you can use --ThemePanelBlur to add blur */
