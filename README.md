@@ -5,4 +5,6 @@ This is taken from somewhere else I forget where but I think its in the css itse
 
 Hopefully no one will see this since I did set it to private.
 
+They will i had to set it to public for the image to work, since im pretty much using github as a CDN lmao.
+
 https://fluxer.com/theme/3c17279d7ce0af3c
